@@ -1,0 +1,11 @@
+# Private: WhatsApp login, saved messages, ChatGPT link
+kuku-data/
+*.db
+*.db-wal
+*.db-shm
+chatgpt-link.txt
+qr.png
+
+# Build output and local toolchain
+*.exe
+.tools/
